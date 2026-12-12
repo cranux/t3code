@@ -16021,7 +16021,16 @@
   "e05df18a60c4310e": "Gemeinsame Richtlinie",
   "1a242d5421628927": "Steuert, ob Hintergrundarbeit laufen darf, nachdem ein abonniertes Intervall ausgelöst wurde.",
   "77fdf9a4e5c0285d": "Status der Remote-Branches im Hintergrund aktualisieren.",
-  "f611fca39aa67e8f": [["count", "plural", { "one": "Sekunde", "other": "Sekunden" }]],
+  "f611fca39aa67e8f": [
+    [
+      "count",
+      "plural",
+      {
+        "one": "Sekunde",
+        "other": "Sekunden"
+      }
+    ]
+  ],
   "ec045fc4902f8611": "Intervall für Anbieterzustand",
   "bae66b38e31db722": "Verfügbarkeit, Versionen und Anmeldestatus der Anbieter aktualisieren. Aktualisierungen des Modellkatalogs folgen den Update-Prüfungen der Anbieter.",
   "4105164e21ea3baf": "Energiemonitor des Hosts",
@@ -23506,5 +23515,83 @@
   "f706aecb14cff5d5": ["Eingabe: ", ["tokens"], ", ", ["cached"], " im Cache"],
   "4dfea773d58f15a8": ["Eingabe: ", ["tokens"]],
   "a9de1f058a7e1f55": ["Ausgabe: ", ["tokens"]],
-  "eaf3beb8101eccd9": "Nichts ausgewählt"
+  "eaf3beb8101eccd9": "Nichts ausgewählt",
+  "0917cadb56ffdcb5": ["Cache ", ["percent"]],
+  "cafa73502ce09dbd": [
+    [
+      "count",
+      "plural",
+      {
+        "one": [["count"], " Runde"],
+        "other": [["count"], " Runden"]
+      }
+    ]
+  ],
+  "8f761dd2e82d6d3d": "Wird synchronisiert…",
+  "5bbf2eac46cb9e21": "Nicht synchronisiert",
+  "486499bc88f69c03": [
+    "Vor ",
+    [
+      "count",
+      "plural",
+      {
+        "one": [["count"], " Sekunde"],
+        "other": [["count"], " Sekunden"]
+      }
+    ],
+    " synchronisiert"
+  ],
+  "0e9ef1bff083eb07": [
+    "Vor ",
+    [
+      "count",
+      "plural",
+      {
+        "one": [["count"], " Minute"],
+        "other": [["count"], " Minuten"]
+      }
+    ],
+    " synchronisiert"
+  ],
+  "88fb697d882483bc": [
+    "Vor ",
+    [
+      "count",
+      "plural",
+      {
+        "one": [["count"], " Stunde"],
+        "other": [["count"], " Stunden"]
+      }
+    ],
+    " synchronisiert"
+  ],
+  "c0c74d6f3520968f": [
+    {
+      "t": "span",
+      "i": 1,
+      "c": {
+        "i": 2,
+        "v": "v"
+      }
+    },
+    {
+      "t": "span",
+      "i": 3,
+      "c": " % übrig"
+    }
+  ],
+  "f40fbb85afb76624": "Ultra",
+  "2e8ae3eb931fdfe5": "Woche",
+  "fafd130aa674dc4c": "Monat",
+  "47758ddf072d9633": "Sitzung",
+  "777d269f07064cc7": "Kontingent",
+  "42b0c34a7da13697": "Gemeldetes Kontingent",
+  "6d3b03c91892b65a": [["family"], " (geteilt)"],
+  "0fa772e91e26560f": "Wochenlimit nicht verfügbar",
+  "a945a6b908426a80": "Limit erreicht",
+  "f19b02d3214f38ba": ["Voraussichtlich in ", ["time"], " aufgebraucht"],
+  "673c4e568bdc3b9c": "Könnte vor der Rücksetzung aufgebraucht sein",
+  "ef37ad03be9dd544": ["Voraussichtlich ", ["percent"], " bei Rücksetzung übrig"],
+  "a0716f722a35f4e1": "Keine Prognose verfügbar",
+  "427c46cf712e8cb6": "Rücksetz-Guthaben"
 }

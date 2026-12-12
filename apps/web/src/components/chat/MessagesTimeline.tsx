@@ -165,6 +165,7 @@ import { useThreadFindPositionReader } from "./useThreadFindPositionReader";
 import { ThreadActivityAnnouncer } from "./ThreadActivityAnnouncer";
 import { useStableHandoffRuns, useIncrementalTimelineRows, useStableRows } from "./useTimelineRows";
 import { useClientSettings } from "../../hooks/useSettings";
+import { flashScrollbar } from "../w3/scrollbar/flashScrollbar";
 import { useAtomValue } from "@effect/atom-react";
 import { serverEnvironment } from "../../state/server";
 
@@ -1175,6 +1176,7 @@ const ConversationTimeline = memo(function ConversationTimeline({
   const dispatchHistoryAutoLoadStable = useStableCallback(dispatchHistoryAutoLoad);
 
   const handleScroll = () => {
+    flashScrollbar(listRef.current?.getScrollableNode());
     if (restoringThreadPosition || listRef.current?.getState?.().data !== rows) return;
     const isAtEnd = rememberPosition(liveFollowEnabled && !anchoredEndSpace);
     if (isAtEnd !== undefined && !citationPositioning) {

@@ -1,0 +1,103 @@
+/* The membership card: the provider color, deeper on the left under the reading, lifting to the
+   right where the logo shows. */
+[data-w3-limits-card] {
+  background: linear-gradient(
+    115deg,
+    color-mix(in oklab, var(--w3-card) 80%, #000) 0%,
+    var(--w3-card) 50%,
+    color-mix(in oklab, var(--w3-card) 78%, #fff) 100%
+  );
+  box-shadow:
+    0 14px 30px -18px color-mix(in oklab, var(--w3-card) 85%, transparent),
+    inset 0 1px 0 rgb(255 255 255 / 0.18);
+}
+
+/* The logo fades in from the left so it never sits under the reading. */
+[data-w3-limits-card-art] {
+  mask-image: linear-gradient(to right, transparent 30%, #000 72%);
+}
+
+/* A white halftone bitmap: a static dot grid masks the whitened logo into printed dots. The
+   second grid sits half a cell over, so the two together read as one staggered screen. */
+[data-w3-limits-card-dots] {
+  filter: brightness(0) invert(1);
+  opacity: 0.42;
+  mask-image: radial-gradient(circle, #000 26%, transparent 34%);
+  mask-size: 8px 8px;
+}
+
+[data-w3-limits-card-dots="b"] {
+  mask-position: 4px 4px;
+}
+
+/* Breathes continuously, an exception to AGENTS.md's no-looping-animation rule that the fork's
+   maintainer signed off on. Opacity alone on its own layer, so the compositor carries it. */
+[data-w3-limits-card-dots] {
+  will-change: opacity;
+  animation: w3-limits-breathe 1.6s ease-in-out infinite alternate;
+}
+
+[data-w3-limits-card-dots="b"] {
+  animation-delay: -1.6s;
+}
+
+@keyframes w3-limits-breathe {
+  from {
+    opacity: 0.15;
+  }
+  to {
+    opacity: 0.8;
+  }
+}
+
+[data-w3-limits-glass] {
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 0.35),
+    0 8px 20px -14px rgb(0 0 0 / 0.35);
+}
+
+/* The sync dot: green when settled, amber while syncing, with a ring that breathes out of it.
+   Transform and opacity only, so the compositor carries the loop. */
+[data-w3-limits-sync-dot] {
+  background: var(--color-emerald-400);
+  box-shadow: 0 0 6px var(--color-emerald-400);
+}
+
+[data-w3-limits-sync-dot="busy"] {
+  background: var(--color-amber-300);
+  box-shadow: 0 0 6px var(--color-amber-300);
+}
+
+[data-w3-limits-sync-dot]::after {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: inherit;
+  content: "";
+  animation: w3-limits-sync 2s ease-out infinite;
+}
+
+[data-w3-limits-sync-dot="busy"]::after {
+  animation-duration: 0.9s;
+}
+
+@keyframes w3-limits-sync {
+  from {
+    opacity: 0.7;
+    transform: scale(1);
+  }
+  to {
+    opacity: 0;
+    transform: scale(2.8);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-w3-limits-sync-dot]::after {
+    animation: none;
+  }
+
+  [data-w3-limits-card-dots] {
+    animation: none;
+  }
+}

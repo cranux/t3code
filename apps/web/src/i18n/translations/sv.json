@@ -15877,7 +15877,16 @@
   "e05df18a60c4310e": "Delad policy",
   "1a242d5421628927": "Styr om bakgrundsarbete får köras efter att ett prenumererat intervall har utlösts.",
   "77fdf9a4e5c0285d": "Uppdatera status för fjärrgrenar i bakgrunden.",
-  "f611fca39aa67e8f": [["count", "plural", { "one": "sekund", "other": "sekunder" }]],
+  "f611fca39aa67e8f": [
+    [
+      "count",
+      "plural",
+      {
+        "one": "sekund",
+        "other": "sekunder"
+      }
+    ]
+  ],
   "ec045fc4902f8611": "Intervall för leverantörshälsa",
   "bae66b38e31db722": "Uppdatera leverantörernas tillgänglighet, versioner och autentiseringsstatus. Uppdateringar av modellkatalogen följer leverantörens uppdateringskontroller.",
   "4105164e21ea3baf": "Strömövervakning av värd",
@@ -23277,5 +23286,83 @@
   "f706aecb14cff5d5": ["Indata: ", ["tokens"], ", ", ["cached"], " cachade"],
   "4dfea773d58f15a8": ["Indata: ", ["tokens"]],
   "a9de1f058a7e1f55": ["Utdata: ", ["tokens"]],
-  "eaf3beb8101eccd9": "Inget valt"
+  "eaf3beb8101eccd9": "Inget valt",
+  "0917cadb56ffdcb5": ["Cache ", ["percent"]],
+  "cafa73502ce09dbd": [
+    [
+      "count",
+      "plural",
+      {
+        "one": [["count"], " tur"],
+        "other": [["count"], " turer"]
+      }
+    ]
+  ],
+  "8f761dd2e82d6d3d": "Synkroniserar…",
+  "5bbf2eac46cb9e21": "Inte synkroniserad",
+  "486499bc88f69c03": [
+    "Synkroniserad för ",
+    [
+      "count",
+      "plural",
+      {
+        "one": [["count"], " sekund"],
+        "other": [["count"], " sekunder"]
+      }
+    ],
+    " sedan"
+  ],
+  "0e9ef1bff083eb07": [
+    "Synkroniserad för ",
+    [
+      "count",
+      "plural",
+      {
+        "one": [["count"], " minut"],
+        "other": [["count"], " minuter"]
+      }
+    ],
+    " sedan"
+  ],
+  "88fb697d882483bc": [
+    "Synkroniserad för ",
+    [
+      "count",
+      "plural",
+      {
+        "one": [["count"], " timme"],
+        "other": [["count"], " timmar"]
+      }
+    ],
+    " sedan"
+  ],
+  "c0c74d6f3520968f": [
+    {
+      "t": "span",
+      "i": 1,
+      "c": {
+        "i": 2,
+        "v": "v"
+      }
+    },
+    {
+      "t": "span",
+      "i": 3,
+      "c": " % kvar"
+    }
+  ],
+  "f40fbb85afb76624": "Ultra",
+  "2e8ae3eb931fdfe5": "Veckovis",
+  "fafd130aa674dc4c": "Månadsvis",
+  "47758ddf072d9633": "Session",
+  "777d269f07064cc7": "Kvot",
+  "42b0c34a7da13697": "Rapporterad kvot",
+  "6d3b03c91892b65a": [["family"], " (delad)"],
+  "0fa772e91e26560f": "Veckogräns inte tillgänglig",
+  "a945a6b908426a80": "Gränsen nådd",
+  "f19b02d3214f38ba": ["Tar slut om ca ", ["time"]],
+  "673c4e568bdc3b9c": "Kan ta slut före återställning",
+  "ef37ad03be9dd544": ["Ca ", ["percent"], " kvar vid återställning"],
+  "a0716f722a35f4e1": "Ingen prognos tillgänglig",
+  "427c46cf712e8cb6": "Återställningskrediter"
 }

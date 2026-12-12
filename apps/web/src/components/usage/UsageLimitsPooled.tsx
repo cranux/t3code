@@ -19,7 +19,6 @@ import { normalizeProviderAccentColor } from "@t3tools/client-runtime/state/prov
 import { AlertTriangleIcon, ExternalLinkIcon, InfoIcon, TicketIcon } from "lucide-react";
 import {
   createContext,
-  Fragment,
   type ReactNode,
   type RefObject,
   use,
@@ -39,6 +38,7 @@ import { Button } from "../ui/button";
 import { OpenAI } from "../Icons";
 import { Alert, AlertTitle } from "../ui/alert";
 import { Popover, PopoverCreateHandle, PopoverPopup, PopoverTrigger } from "../ui/popover";
+import { LimitsCardGrid } from "../w3/limits/LimitsCardGrid";
 import { PaceIcon, ResetCreditDialog, barColor, usePaceMark, useResetCredit } from "./UsageLimits";
 import {
   collectExternalUsageLinks,
@@ -752,6 +752,7 @@ function ExternalUsageInfo({ link }: { readonly link: ExternalUsageLink }) {
   );
 }
 
+// oxlint-disable-next-line eslint/no-unused-vars -- W3: replaced by LimitsCardGrid, kept so upstream merges stay clean
 function PoolSection({
   pool,
   now,
@@ -816,9 +817,6 @@ export function UsageLimitsPooled({
   const quotaSources = collectHttpQuotaSources(presentations);
   const notices = collectLimitNotices(presentations, m);
   const externalLinks = collectExternalUsageLinks(presentations, m);
-  const unplacedLinks = externalLinks.filter(
-    (link) => !pools.some((pool) => pool.driver === link.driver),
-  );
   return (
     <div className="flex flex-col gap-8">
       {pools.length === 0 &&
@@ -830,15 +828,12 @@ export function UsageLimitsPooled({
         </p>
       ) : null}
       <SegmentPopoverContext value={segmentPopover}>
-        {pools.map((pool) => (
-          <Fragment key={pool.driver}>
-            <PoolSection
-              pool={pool}
-              now={now}
-              links={externalLinks.filter((link) => link.driver === pool.driver)}
-            />
-          </Fragment>
-        ))}
+        <LimitsCardGrid
+          pools={pools}
+          presentations={presentations}
+          now={now}
+          popover={segmentPopover}
+        />
       </SegmentPopoverContext>
       <Popover handle={segmentPopover} actionsRef={segmentPopoverActions}>
         {({ payload }) =>
@@ -881,7 +876,7 @@ export function UsageLimitsPooled({
           ))}
         </section>
       ))}
-      {unplacedLinks.map((link) => (
+      {externalLinks.map((link) => (
         <section
           key={`${link.driver}:${link.url}`}
           className="flex flex-wrap items-center justify-between gap-3 rounded-xl border p-4"

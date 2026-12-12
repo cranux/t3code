@@ -17307,7 +17307,12 @@
     [
       "count",
       "plural",
-      { "few": "sekundy", "many": "sekund", "one": "sekunda", "other": "sekundy" }
+      {
+        "few": "sekundy",
+        "many": "sekund",
+        "one": "sekunda",
+        "other": "sekundy"
+      }
     ]
   ],
   "ec045fc4902f8611": "Interwał sprawdzania stanu dostawcy",
@@ -25084,5 +25089,83 @@
   "f706aecb14cff5d5": ["Wejście: ", ["tokens"], ", ", ["cached"], " z pamięci podręcznej"],
   "4dfea773d58f15a8": ["Wejście: ", ["tokens"]],
   "a9de1f058a7e1f55": ["Wyjście: ", ["tokens"]],
-  "eaf3beb8101eccd9": "Nic nie wybrano"
+  "eaf3beb8101eccd9": "Nic nie wybrano",
+  "0917cadb56ffdcb5": ["Cache ", ["percent"]],
+  "cafa73502ce09dbd": [
+    [
+      "count",
+      "plural",
+      {
+        "one": [["count"], " turn"],
+        "other": [["count"], " turns"]
+      }
+    ]
+  ],
+  "8f761dd2e82d6d3d": "Syncing…",
+  "5bbf2eac46cb9e21": "Not synced",
+  "486499bc88f69c03": [
+    "Synced ",
+    [
+      "count",
+      "plural",
+      {
+        "one": [["count"], " second"],
+        "other": [["count"], " seconds"]
+      }
+    ],
+    " ago"
+  ],
+  "0e9ef1bff083eb07": [
+    "Synced ",
+    [
+      "count",
+      "plural",
+      {
+        "one": [["count"], " minute"],
+        "other": [["count"], " minutes"]
+      }
+    ],
+    " ago"
+  ],
+  "88fb697d882483bc": [
+    "Synced ",
+    [
+      "count",
+      "plural",
+      {
+        "one": [["count"], " hour"],
+        "other": [["count"], " hours"]
+      }
+    ],
+    " ago"
+  ],
+  "c0c74d6f3520968f": [
+    {
+      "t": "span",
+      "i": 1,
+      "c": {
+        "i": 2,
+        "v": "v"
+      }
+    },
+    {
+      "t": "span",
+      "i": 3,
+      "c": "% left"
+    }
+  ],
+  "f40fbb85afb76624": "Ultra",
+  "2e8ae3eb931fdfe5": "Weekly",
+  "fafd130aa674dc4c": "Monthly",
+  "47758ddf072d9633": "Session",
+  "777d269f07064cc7": "Quota",
+  "42b0c34a7da13697": "Reported quota",
+  "6d3b03c91892b65a": [["family"], " (shared)"],
+  "0fa772e91e26560f": "Weekly limit unavailable",
+  "a945a6b908426a80": "Limit reached",
+  "f19b02d3214f38ba": ["Est. empty in ", ["time"]],
+  "673c4e568bdc3b9c": "May run out before reset",
+  "ef37ad03be9dd544": ["Est. ", ["percent"], " left at reset"],
+  "a0716f722a35f4e1": "Forecast unavailable",
+  "427c46cf712e8cb6": "Reset credits"
 }

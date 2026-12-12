@@ -15991,7 +15991,16 @@
   "e05df18a60c4310e": "Política compartilhada",
   "1a242d5421628927": "Controla se o trabalho em segundo plano pode rodar depois que um intervalo inscrito dispara.",
   "77fdf9a4e5c0285d": "Atualiza o status dos branches remotos em segundo plano.",
-  "f611fca39aa67e8f": [["count", "plural", { "one": "segundo", "other": "segundos" }]],
+  "f611fca39aa67e8f": [
+    [
+      "count",
+      "plural",
+      {
+        "one": "segundo",
+        "other": "segundos"
+      }
+    ]
+  ],
   "ec045fc4902f8611": "Intervalo de saúde dos provedores",
   "bae66b38e31db722": "Atualiza a disponibilidade, as versões e o estado de autenticação dos provedores. As atualizações do catálogo de modelos seguem as verificações de atualização dos provedores.",
   "4105164e21ea3baf": "Monitor de energia do host",
@@ -23444,5 +23453,80 @@
   "f706aecb14cff5d5": ["Entrada: ", ["tokens"], ", ", ["cached"], " em cache"],
   "4dfea773d58f15a8": ["Entrada: ", ["tokens"]],
   "a9de1f058a7e1f55": ["Saída: ", ["tokens"]],
-  "eaf3beb8101eccd9": "Nenhuma opção selecionada"
+  "eaf3beb8101eccd9": "Nenhuma opção selecionada",
+  "0917cadb56ffdcb5": ["Cache ", ["percent"]],
+  "cafa73502ce09dbd": [
+    [
+      "count",
+      "plural",
+      {
+        "one": [["count"], " turno"],
+        "other": [["count"], " turnos"]
+      }
+    ]
+  ],
+  "8f761dd2e82d6d3d": "Sincronizando…",
+  "5bbf2eac46cb9e21": "Não sincronizado",
+  "486499bc88f69c03": [
+    "Sincronizado há ",
+    [
+      "count",
+      "plural",
+      {
+        "one": [["count"], " segundo"],
+        "other": [["count"], " segundos"]
+      }
+    ]
+  ],
+  "0e9ef1bff083eb07": [
+    "Sincronizado há ",
+    [
+      "count",
+      "plural",
+      {
+        "one": [["count"], " minuto"],
+        "other": [["count"], " minutos"]
+      }
+    ]
+  ],
+  "88fb697d882483bc": [
+    "Sincronizado há ",
+    [
+      "count",
+      "plural",
+      {
+        "one": [["count"], " hora"],
+        "other": [["count"], " horas"]
+      }
+    ]
+  ],
+  "c0c74d6f3520968f": [
+    {
+      "t": "span",
+      "i": 1,
+      "c": {
+        "i": 2,
+        "v": "v"
+      }
+    },
+    {
+      "t": "span",
+      "i": 3,
+      "c": "% restante"
+    }
+  ],
+  "f40fbb85afb76624": "Ultra",
+  "2e8ae3eb931fdfe5": "Semanal",
+  "fafd130aa674dc4c": "Mensal",
+  "47758ddf072d9633": "Sessão",
+  "777d269f07064cc7": "Cota",
+  "42b0c34a7da13697": "Cota informada",
+  "6d3b03c91892b65a": [["family"], " (compartilhado)"],
+  "0fa772e91e26560f": "Limite semanal indisponível",
+  "a945a6b908426a80": "Limite atingido",
+  "f19b02d3214f38ba": ["Esgota em aprox. ", ["time"]],
+  "673c4e568bdc3b9c": "Pode esgotar antes da reposição",
+  "ef37ad03be9dd544": ["Restam aprox. ", ["percent"], " na reposição"],
+  "a0716f722a35f4e1": "Previsão indisponível",
+  "427c46cf712e8cb6": "Créditos de reposição"
 }

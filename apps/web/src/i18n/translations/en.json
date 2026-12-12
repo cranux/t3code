@@ -15761,7 +15761,16 @@
   "e05df18a60c4310e": "Shared policy",
   "1a242d5421628927": "Controls whether background work may run after a subscribed interval fires.",
   "77fdf9a4e5c0285d": "Refresh remote branch status in the background.",
-  "f611fca39aa67e8f": [["count", "plural", { "one": "second", "other": "seconds" }]],
+  "f611fca39aa67e8f": [
+    [
+      "count",
+      "plural",
+      {
+        "one": "second",
+        "other": "seconds"
+      }
+    ]
+  ],
   "ec045fc4902f8611": "Provider health interval",
   "bae66b38e31db722": "Refresh provider availability, versions, and auth state. Model catalog updates follow Provider update checks.",
   "4105164e21ea3baf": "Host power monitor",
@@ -23136,5 +23145,83 @@
   "f706aecb14cff5d5": ["Input: ", ["tokens"], ", ", ["cached"], " cached"],
   "4dfea773d58f15a8": ["Input: ", ["tokens"]],
   "a9de1f058a7e1f55": ["Output: ", ["tokens"]],
-  "eaf3beb8101eccd9": "None selected"
+  "eaf3beb8101eccd9": "None selected",
+  "0917cadb56ffdcb5": ["Cache ", ["percent"]],
+  "cafa73502ce09dbd": [
+    [
+      "count",
+      "plural",
+      {
+        "one": [["count"], " turn"],
+        "other": [["count"], " turns"]
+      }
+    ]
+  ],
+  "8f761dd2e82d6d3d": "Syncing…",
+  "5bbf2eac46cb9e21": "Not synced",
+  "486499bc88f69c03": [
+    "Synced ",
+    [
+      "count",
+      "plural",
+      {
+        "one": [["count"], " second"],
+        "other": [["count"], " seconds"]
+      }
+    ],
+    " ago"
+  ],
+  "0e9ef1bff083eb07": [
+    "Synced ",
+    [
+      "count",
+      "plural",
+      {
+        "one": [["count"], " minute"],
+        "other": [["count"], " minutes"]
+      }
+    ],
+    " ago"
+  ],
+  "88fb697d882483bc": [
+    "Synced ",
+    [
+      "count",
+      "plural",
+      {
+        "one": [["count"], " hour"],
+        "other": [["count"], " hours"]
+      }
+    ],
+    " ago"
+  ],
+  "c0c74d6f3520968f": [
+    {
+      "t": "span",
+      "i": 1,
+      "c": {
+        "i": 2,
+        "v": "v"
+      }
+    },
+    {
+      "t": "span",
+      "i": 3,
+      "c": "% left"
+    }
+  ],
+  "f40fbb85afb76624": "Ultra",
+  "2e8ae3eb931fdfe5": "Weekly",
+  "fafd130aa674dc4c": "Monthly",
+  "47758ddf072d9633": "Session",
+  "777d269f07064cc7": "Quota",
+  "42b0c34a7da13697": "Reported quota",
+  "6d3b03c91892b65a": [["family"], " (shared)"],
+  "0fa772e91e26560f": "Weekly limit unavailable",
+  "a945a6b908426a80": "Limit reached",
+  "f19b02d3214f38ba": ["Est. empty in ", ["time"]],
+  "673c4e568bdc3b9c": "May run out before reset",
+  "ef37ad03be9dd544": ["Est. ", ["percent"], " left at reset"],
+  "a0716f722a35f4e1": "Forecast unavailable",
+  "427c46cf712e8cb6": "Reset credits"
 }
