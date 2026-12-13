@@ -23520,5 +23520,11 @@
   "673c4e568bdc3b9c": "Podría agotarse antes del reinicio",
   "ef37ad03be9dd544": ["Quedará aprox. el ", ["percent"], " al reiniciarse"],
   "a0716f722a35f4e1": "Previsión no disponible",
-  "427c46cf712e8cb6": "Créditos de reinicio"
+  "427c46cf712e8cb6": "Créditos de reinicio",
+  "1ec130a298028d90": "Nieve",
+  "9a159fce7966a156": "Estrellas",
+  "82dac23c93cde421": "Animación de fondo",
+  "ceeb5bfec4fa6b2d": "Muestra una capa suave y de bajo consumo de nieve o cielo estrellado sobre la ventana.",
+  "ab872c823955ee50": "Restablecer la animación de fondo por defecto",
+  "3d65ab437e671790": "Nieve (predeterminado)"
 }

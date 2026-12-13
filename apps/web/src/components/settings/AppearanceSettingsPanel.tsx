@@ -39,6 +39,7 @@ import { PanelAnimationsPreview } from "./PanelAnimationsPreview";
 import { TypographySection } from "./TypographySettings";
 import { ThreadDetailsItemsRow } from "./ThreadDetailsItemsRow";
 import { SidebarRowLayoutRow } from "./SidebarRowLayoutRow";
+import { AmbientBackdropSetting } from "../w3/ambientBackdrop/AmbientBackdropSetting";
 
 const ENVIRONMENT_IDENTIFICATION_LABELS: Record<EnvironmentIdentificationMode, string> = {
   artwork: msg("Artwork"),
@@ -269,6 +270,8 @@ export function AppearanceSettingsPanel() {
             </div>
           }
         />
+
+        <AmbientBackdropSetting />
 
         <SettingsRow
           {...searchableSetting("chat-width")}

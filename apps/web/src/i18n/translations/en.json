@@ -23223,5 +23223,11 @@
   "673c4e568bdc3b9c": "May run out before reset",
   "ef37ad03be9dd544": ["Est. ", ["percent"], " left at reset"],
   "a0716f722a35f4e1": "Forecast unavailable",
-  "427c46cf712e8cb6": "Reset credits"
+  "427c46cf712e8cb6": "Reset credits",
+  "1ec130a298028d90": "Snow",
+  "9a159fce7966a156": "Stars",
+  "82dac23c93cde421": "Background animation",
+  "ceeb5bfec4fa6b2d": "Render a gentle, low-power snow or starry sky layer across the window.",
+  "ab872c823955ee50": "Reset background animation to default",
+  "3d65ab437e671790": "Snow (default)"
 }

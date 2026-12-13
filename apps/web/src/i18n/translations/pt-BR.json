@@ -23528,5 +23528,11 @@
   "673c4e568bdc3b9c": "Pode esgotar antes da reposição",
   "ef37ad03be9dd544": ["Restam aprox. ", ["percent"], " na reposição"],
   "a0716f722a35f4e1": "Previsão indisponível",
-  "427c46cf712e8cb6": "Créditos de reposição"
+  "427c46cf712e8cb6": "Créditos de reposição",
+  "1ec130a298028d90": "Neve",
+  "9a159fce7966a156": "Estrelas",
+  "82dac23c93cde421": "Animação de fundo",
+  "ceeb5bfec4fa6b2d": "Renderiza uma camada suave e leve de neve ou céu estrelado na janela.",
+  "ab872c823955ee50": "Redefinir animação de fundo para o padrão",
+  "3d65ab437e671790": "Neve (padrão)"
 }

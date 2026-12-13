@@ -23364,5 +23364,11 @@
   "673c4e568bdc3b9c": "Kan ta slut före återställning",
   "ef37ad03be9dd544": ["Ca ", ["percent"], " kvar vid återställning"],
   "a0716f722a35f4e1": "Ingen prognos tillgänglig",
-  "427c46cf712e8cb6": "Återställningskrediter"
+  "427c46cf712e8cb6": "Återställningskrediter",
+  "1ec130a298028d90": "Snö",
+  "9a159fce7966a156": "Stjärnor",
+  "82dac23c93cde421": "Bakgrundsanimation",
+  "ceeb5bfec4fa6b2d": "Visar ett mjukt, resurssnålt lager av snö eller stjärnhimmel över fönstret.",
+  "ab872c823955ee50": "Återställ bakgrundsanimation till standard",
+  "3d65ab437e671790": "Snö (standard)"
 }
